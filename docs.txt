@@ -1,0 +1,11 @@
+1) Api --- Should Contains ALL Apis -- /api/
+    1) GET /test/ -- test api
+
+
+2) Register -- Contains Auth -- /auth/ 
+    1) POST /login -- No views made using TokenObtainPairView.as_view() and only takes username and password
+    
+    2) POST /signup -- Takes username and password
+                    -- Checks username available or not
+                    -- returns access token and refresh token or error
+    3) GET /me -- checks if user is authenticated and returns current user's username and id
